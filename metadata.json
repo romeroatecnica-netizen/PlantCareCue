@@ -1,0 +1,6 @@
+{
+  "name": "PlantCareCue — Home, Terrace & Outdoor Plant Care Planner by Month, Climate & Placement",
+  "description": "100% client-side home, terrace and outdoor plant care advisor by climate region, month of the year and placement with frost alerts, pest prevention, monthly checklist and 12-month calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

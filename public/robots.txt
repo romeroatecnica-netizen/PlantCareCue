@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plantcarecue.bastelar.com/sitemap.xml
